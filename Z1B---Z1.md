@@ -1,5 +1,12 @@
 # Z1B / Z1 Documentation - By Nyxw
 
+## Values you'll need:
+
+* Loading time of the game
+* How much memory you allocated
+* Time it takes to load 16 chunks
+* Record the Average, 1% and 0.1% lows during a PvP Game of your choice! I recommend MSI Afterburner 
+
 ## Calculations
 
 * Calculation order: Delta > Alpha > Zeta
