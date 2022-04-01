@@ -20,6 +20,9 @@ Loading Grade (Alpha L) = If the **Delta L ( Time taken to load chunk )** is sma
 FINAL SCORE (Before Cut) = The average of all **Alpha F**s + 240 (If you're curious, without this, some score can be set super low, causing the numbers to go into the negatives. This serves as a prevention.)
 FINAL SCORE (After Cut) = Final Score (BC) - Alpha C - Alpha L - Memory Calc
 
+## Report Issues / Give Suggestions
+I may look into the GitHub issues section from time to time, but if it is urgent, please DM me on Discord: Exynios#6680
+
 ## Download
 
 Folder for Beta Releases: [Go to Google Drive](https://drive.google.com/drive/folders/1jd4EmHUhR2HFnpjGNITb9K5JM908psbD?usp=sharing) <br>
