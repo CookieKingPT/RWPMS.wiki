@@ -21,7 +21,7 @@ The way every version works, including the calculations, will be on the pages fo
 
 What I can say though, is that this, is nothing more, **than a Google Spreadsheet**.... What, you think I am kidding? I am not. You can download the version you want on the documentation page of that version, you alter some values and **BOOM!** You get the score, and a chart :D
 
-This is how it looks like:
+This is how it looks like [Z1B - Note the final results there are just examples. Don't take them serious]:
 
 ![RWPMS Z1B](https://i.imgur.com/AIMq0Ac.png)
 
