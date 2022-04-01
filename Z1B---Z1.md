@@ -1,0 +1,22 @@
+# Z1B / Z1 Documentation - By Nyxw
+
+## Calculations
+
+* Calculation order: Delta > Alpha > Zeta
+
+* Deltas:<br>
+
+Chunk Calculations = 16(Set number of Chunks) / Delta C(Time taken to load the 16 chunks) <br>
+Memory Calculation = Delta M(Memory allocated to the game) / 16
+
+* Alphas:<br>
+
+Framerate Calculations (Alpha F) = (Avg or 1% Low or 0.1% Low) * Chunk Calculation <br>
+Chunk Grade (Alpha C) = If the **Chunk Calculation Result** is lower than 2, then it is a FAIL. If not, then it's a PASS. Score deduction of 115 if FAIL, 0 if PASS! <br>
+Loading Grade (Alpha L) = If the **Delta L ( Time taken to load chunk )** is smaller than 25, it's a PASS, if not, a FAIL. If it FAILS there is a point deduction of 70, if it passed, no points are deducted!
+
+* Zetas: <br>
+
+FINAL SCORE (Before Cut) = The average of all **Alpha F**s + 240 (If you're curious, without this, some score can be set super low, causing the numbers to go into the negatives. This serves as a prevention.)
+FINAL SCORE (After Cut) = Final Score (BC) - Alpha C - Alpha L - Memory Calc
+
