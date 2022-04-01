@@ -23,4 +23,4 @@ FINAL SCORE (After Cut) = Final Score (BC) - Alpha C - Alpha L - Memory Calc
 ## Download
 
 Folder for Beta Releases: [Go to Google Drive](https://drive.google.com/drive/folders/1jd4EmHUhR2HFnpjGNITb9K5JM908psbD?usp=sharing) <br>
-Direct Z1B Download: [Go to Google Drive](https://docs.google.com/spreadsheets/d/1FATxv4aDaG2_bfF0beWPmQEDdkOO0V_d/edit?usp=sharing&ouid=104818453944480533168&rtpof=true&sd=true)
+Direct Z1B Download (After you click the link, go to the top left, click File, and find the Download option. Download as XLSX! ONLY USE IT IN THE EXCEL PC APP OR GOOGLE SHEETS. EXCEL WEB DOESN'T RECOGNIZE =IF, BREAKING THE SYSTEM): [Go to Google Drive](https://docs.google.com/spreadsheets/d/1FATxv4aDaG2_bfF0beWPmQEDdkOO0V_d/edit?usp=sharing&ouid=104818453944480533168&rtpof=true&sd=true)
