@@ -22,5 +22,5 @@ FINAL SCORE (After Cut) = Final Score (BC) - Alpha C - Alpha L - Memory Calc
 
 ## Download
 
-Folder for Beta Releases: [Go to Google Drive](https://drive.google.com/drive/folders/1jd4EmHUhR2HFnpjGNITb9K5JM908psbD?usp=sharing)
+Folder for Beta Releases: [Go to Google Drive](https://drive.google.com/drive/folders/1jd4EmHUhR2HFnpjGNITb9K5JM908psbD?usp=sharing) <br>
 Direct Z1B Download: [Go to Google Drive](https://docs.google.com/spreadsheets/d/1FATxv4aDaG2_bfF0beWPmQEDdkOO0V_d/edit?usp=sharing&ouid=104818453944480533168&rtpof=true&sd=true)
